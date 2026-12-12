@@ -1,0 +1,23 @@
+#MODIFY/COMMENT/UNCOMMENT, SEE THE DIFFERENCE IN THE RESULT
+/random/setSeeds 19577794 424238336
+
+#setting number of cores
+#MODIFY - SEE THE DIFFERENCE IN TIME EXECUTION
+/run/numberOfThreads 2
+
+/run/initialize
+
+#settings
+#MODIFY VERBOSE TO 1 OR 2 - SEE THE AMOUNT OF INFORMATION PRINTING
+/control/verbose 0
+/run/verbose 0
+/tracking/verbose 0
+
+# The GPS point source, cone and design energy come from DetectorConstruction.
+
+#statistics
+#MODIFY - SEE HOW FREQUENT IS PROGRESS PRINTING
+/run/printProgress 10
+
+#MODIFY THE STATISTICS, SEE HOW THE RESULTS ARE CHANGED
+/run/beamOn 1000

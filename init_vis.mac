@@ -1,0 +1,28 @@
+# Macro file for the initialization of example ch01
+# in interactive session
+#
+# Set some default verbose
+/control/verbose 2
+/control/saveHistory
+/run/verbose 2
+#
+# Change the default number of threads (in multi-threaded mode)
+#/run/numberOfThreads 4
+#
+#Initialize kernel
+/run/initialize
+# The GPS point source and cone come from DetectorConstruction.
+
+# Match the silicon detector volume. The default pixel width is 2 mm.
+/score/create/boxMesh silicon
+/score/mesh/boxSize {temDetectorSize} mm
+/score/mesh/translate/xyz 0 0 {temDetectorZ} mm
+/score/mesh/nBin 250 250 1
+/score/quantity/energyDeposit eDep keV
+
+
+/score/close
+
+
+# Visualization setting
+/control/execute vis.mac

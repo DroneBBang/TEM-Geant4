@@ -1,0 +1,14 @@
+# Category example History
+
+See `CONTRIBUTING.rst` for details of **required** info/format for each entry,
+which **must** added in reverse chronological order (newest at the top). It must **not**
+be used as a substitute for writing good git commit messages!
+
+## 2026-12-13 Jengsu Yoo
+- Modification to TEM simulation structure.
+- commit (V 1.0.00)
+
+## 2026-10-09 Alexei Sytov
+- First commit (https://github.com/asytov00/examplekorea)
+
+
