@@ -208,7 +208,13 @@ $$
 
 The solver locates the first maximum of focusing power $-C$, then uses bisection between zero field and that maximum to match $C=-1/f$. It converts the resulting $k$ to $B_0=2B\rho k/\sigma$. The symmetric field is equivalent to a thin-lens matrix with a drift $h=f(1-A)$ on each side. The principal-plane offset is $\Delta=L-h$, so the front and rear planes lie at $z_c+\Delta$ and $z_c-\Delta$, respectively. [Khan and Jagannathan, round magnetic electron lenses, §§4–6](https://arxiv.org/abs/2009.13943) · [Wandell, effective and back focal lengths](https://wandell.github.io/FISE-git/chapters/optics-06-morelenses.html#effective-and-back-focal-lengths)
 
-For a weak lens, taking the ray height as nearly constant through the field gives the check $1/f\approx B_0^2\sigma\sqrt{\pi}\,\operatorname{erf}(U)/(4(B\rho)^2)$. The fitted values use the integrated ray, whose height can vary inside the bore. [Derivation in TEMOptics.cc](src/TEMOptics.cc)
+For a weak lens, taking the ray height as nearly constant through the field gives the approximation
+
+$$
+\frac{1}{f} \approx \frac{B_0^2 \sigma \sqrt{\pi} \mathrm{erf}(U)}{4(B\rho)^2}.
+$$
+
+The fitted values use the integrated ray, whose height can vary inside the bore. [Derivation in TEMOptics.cc](src/TEMOptics.cc)
 
 ### Column imaging and aperture
 
