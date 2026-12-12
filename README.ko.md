@@ -208,7 +208,13 @@ $$
 
 계산기는 집속력 $-C$가 처음 최대가 되는 지점을 찾습니다. 자장이 0인 지점부터 그 최대점 사이에서 이분 탐색으로 $C=-1/f$를 만족하는 $k$를 구해 $B_0=2B\rho k/\sigma$로 환산합니다. 대칭 자장의 전달 행렬은 얇은 렌즈 양쪽에 길이 $h=f(1-A)$의 자유 전파를 둔 행렬과 같습니다. 주평면 오프셋은 $\Delta=L-h$이며, 앞뒤 주평면은 각각 $z_c+\Delta$, $z_c-\Delta$에 있습니다. [Khan과 Jagannathan, 축대칭 자기 전자렌즈, §§4–6](https://arxiv.org/abs/2009.13943) · [Wandell, 유효 및 후초점거리](https://wandell.github.io/FISE-git/chapters/optics-06-morelenses.html#effective-and-back-focal-lengths)
 
-약한 렌즈에서는 자장 내부의 광선 높이를 거의 일정하다고 두면 $1/f\approx B_0^2\sigma\sqrt{\pi}\,\operatorname{erf}(U)/(4(B\rho)^2)$가 됩니다. 현재 계산기는 보어 안에서 높이가 변하는 광선을 적분해 자장을 맞춥니다. [TEMOptics.cc의 유도 주석](src/TEMOptics.cc)
+약한 렌즈에서는 자장 내부의 광선 높이를 거의 일정하다고 두면 다음 근사식을 얻습니다.
+
+$$
+\frac{1}{f} \approx \frac{B_0^2 \sigma \sqrt{\pi} \mathrm{erf}(U)}{4(B\rho)^2}.
+$$
+
+현재 계산기는 보어 안에서 높이가 변하는 광선을 적분해 자장을 맞춥니다. [TEMOptics.cc의 유도 주석](src/TEMOptics.cc)
 
 ### 컬럼 결상과 개구
 
