@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it."
+title: "TEM-Geant4"
+authors:
+  - family-names: Yoo
+    given-names: Jengsu
+version: 0.1.0
+date-released: 2026-12-14
+license: MIT
+repository-code: "https://github.com/DroneBBang/TEM-Geant4"
+keywords:
+  - Geant4
+  - Transmission Electron Microscopy
+  - Magnetic Lens
+  - Electron Optics
+  - Monte Carlo Simulation
+  - Radiation Transport
