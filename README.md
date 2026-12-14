@@ -1,4 +1,4 @@
-# TEM-Geant4-1
+# TEM-Geant4
 
 [한국어](README.ko.md) | English
 
