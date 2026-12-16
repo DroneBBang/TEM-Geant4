@@ -68,6 +68,13 @@ The model was adapted from the example provided at the 13th International Geant4
 
 ---
 
+
+<details>
+<summary>Show results from the material-patterned object</summary>
+    
+</details>
+---
+
 Electrons start on the optical axis and travel toward negative `z`. The default source emits 200 keV electrons uniformly in solid angle inside a cone with a 2.43° half-angle. The nominal beam radius at the target is 23 mm. The projection stage has a nominal magnification of 8×. [Geant4 General Particle Source](https://geant4.web.cern.ch/documentation/dev/bfad_html/ForApplicationDevelopers/GettingStarted/generalParticleSource.html)
 
 | Lens | Role | Effective focal length (mm) | Gaussian width σ (mm) | Peak field B₀ (mT, approx.) |
