@@ -44,7 +44,7 @@ The model was adapted from the example provided at the 13th International Geant4
 <details>
 <summary>Show results from the original F target</summary>
 
-<img src="docs/coordinate_shape.png" alt="Polygon coordinates for the F-shaped target">
+<img src="docs/coordinate_shape.png" alt="Polygon coordinates for the F-shaped target" width="300">
 
 - Polygon defining the F-shaped target
 
