@@ -1,4 +1,4 @@
-# TEM-Geant4
+# TEM-Geant4-1
 
 한국어 | [English](README.md)
 
@@ -68,6 +68,31 @@ Geant4로 구현한 5렌즈 투과전자현미경(TEM) 모델입니다. 유효 �
 
 ---
 
+
+<details>
+<summary>물질 패터닝된 타겟 예시</summary>
+<img src="docs/speaki-3.png" alt="Original Pattern image">
+
+- 패턴이미지 - 1
+
+<img src="docs/speaki_detector.png" alt="Detection image">
+
+- "패턴이미지 - 1"이 감지기에 투영된 형상
+
+
+<img src="docs/pump-1.png" alt="Original Pattern image">
+
+- 패턴이미지 - 2
+
+<img src="docs/pump_detector.png" alt="Original Pattern image">
+
+- "패턴이미지 - 2"가 감지기에 투영된 형상
+</details>
+
+
+
+---
+
 전자는 광축 위의 점선원에서 출발해 음의 `z` 방향으로 진행합니다. 기본 선원은 200 keV 전자를 반각 2.43°의 원뿔 안에서 입체각에 대해 균일하게 방출합니다. 타깃의 설계 조명 반경은 23 mm이고, 투영부의 설계 배율은 8배입니다. [Geant4 General Particle Source](https://geant4.web.cern.ch/documentation/dev/bfad_html/ForApplicationDevelopers/GettingStarted/generalParticleSource.html)
 
 | 렌즈 | 역할 | 유효 초점거리 (mm) | Gaussian 폭 σ (mm) | 피크 자장 B₀ (mT, 근삿값) |
@@ -112,10 +137,10 @@ Geant4 환경이 설정된 Linux 또는 macOS에서 저장소 루트 기준으�
 
 ```sh
 mkdir build
-cmake -S . -B build
-cmake --build build
 cd build
-./example run.mac
+cmake ../build
+make
+./example
 ```
 
 CMake가 실행 매크로와 타깃 PNG를 빌드 디렉터리로 복사합니다. `run.mac`는 작업 스레드 2개를 요청하고 1,000개 이벤트를 실행합니다. 배치 모드로만 빌드할 경우 구성 단계에서 `-DWITH_GEANT4_UIVIS=OFF`를 지정하면 UI와 시각화 컴포넌트 검색 요청을 생략할 수 있습니다.

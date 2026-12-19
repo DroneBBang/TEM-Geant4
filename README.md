@@ -71,9 +71,22 @@ The model was adapted from the example provided at the 13th International Geant4
 
 <details>
 <summary>Show results from the material-patterned object</summary>
-    <img src="docs/speaki-3.png" alt="Original Pattern image">
+<img src="docs/speaki-3.png" alt="Original Pattern image">
 
-- Original Pattern Image
+- Original Pattern Image - 1
+
+<img src="docs/speaki_detector.png" alt="Detection image">
+
+- Detector energy-deposition map for "Original Pattern Image - 1"
+
+
+<img src="docs/pump-1.png" alt="Original Pattern image">
+
+- Original Pattern Image - 2
+
+<img src="docs/pump_detector.png" alt="Original Pattern image">
+
+- Detector energy-deposition map for "Original Pattern Image - 2"
 </details>
 
 ---
@@ -121,11 +134,11 @@ The application uses a C++17-capable compiler, CMake 3.16 or later, libpng 1.6 o
 From the repository root on Linux or macOS, with Geant4 configured in the shell, run
 
 ```sh
-mkdir -p build
-cmake -S . -B build
-cmake --build build
+mkdir build
 cd build
-./example run.mac
+cmake ../build
+make
+./example
 ```
 
 CMake copies the macros and both image target inputs into the build directory. `run.mac` runs 1,000 events and requests two Geant4 worker threads. The `-DWITH_GEANT4_UIVIS=OFF` configure option lets a batch-only build omit the UI and visualization component requests.
