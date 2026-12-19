@@ -495,7 +495,7 @@ G4VPhysicalVolume* DetectorConstruction::Construct()
 
     // Uncomment one complete target block and comment out the other two.
 
-    --------------- Target generation method 1 - original tungsten F shape target pattern -------------------
+    // --------------- Target generation method 1 - original tungsten F shape target pattern -------------------
     
     // Clockwise F outline seen from +z. One grid unit is one 5 mm stroke.
     std::vector<G4TwoVector> targetOutline = {
