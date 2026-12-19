@@ -44,6 +44,7 @@ endforeach()
 
 configure_file(docs/speaki-3.png docs/speaki-3.png COPYONLY)
 configure_file(docs/speaki-3.matrix docs/speaki-3.matrix COPYONLY)
+configure_file(docs/speaki-3.png docs/pump-1.png COPYONLY)
 
 #----------------------------------------------------------------------------
 # Add the executable, and link it to the Geant4 libraries
