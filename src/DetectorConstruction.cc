@@ -495,33 +495,33 @@ G4VPhysicalVolume* DetectorConstruction::Construct()
 
     // Uncomment one complete target block and comment out the other two.
 
-    // --------------- Target generation method 1 - original tungsten F shape target pattern -------------------
+    --------------- Target generation method 1 - original tungsten F shape target pattern -------------------
     
-    // // Clockwise F outline seen from +z. One grid unit is one 5 mm stroke.
-    // std::vector<G4TwoVector> targetOutline = {
-    //     {-2., -3.}, {-2., 3.}, {2., 3.}, {2., 2.}, {-1., 2.},
-    //     {-1., 0.5}, {1.5, 0.5}, {1.5, -0.5}, {-1., -0.5}, {-1., -3.}
-    // };
-    // for (G4TwoVector& vertex : targetOutline) vertex *= 5.*CLHEP::mm;
+    // Clockwise F outline seen from +z. One grid unit is one 5 mm stroke.
+    std::vector<G4TwoVector> targetOutline = {
+        {-2., -3.}, {-2., 3.}, {2., 3.}, {2., 2.}, {-1., 2.},
+        {-1., 0.5}, {1.5, 0.5}, {1.5, -0.5}, {-1., -0.5}, {-1., -3.}
+    };
+    for (G4TwoVector& vertex : targetOutline) vertex *= 5.*CLHEP::mm;
 
-    // G4ExtrudedSolid* solidTarget = new G4ExtrudedSolid("Target", targetOutline, targetHalfThickness,
-    //                                         G4TwoVector(), 1., G4TwoVector(), 1.);
-    // G4LogicalVolume* logicTarget = new G4LogicalVolume(solidTarget,
-    //                                    tungsten,
-    //                                    "Target");
-    // logicTarget->SetVisAttributes(targetVisAttribute);
-    // const char* detectorImage = "planar_detector";          // set detection file name
-    // const char* detectorColorMap = "defaultLinearColorMap";
-    // const char* imageEvents = "250000";
+    G4ExtrudedSolid* solidTarget = new G4ExtrudedSolid("Target", targetOutline, targetHalfThickness,
+                                            G4TwoVector(), 1., G4TwoVector(), 1.);
+    G4LogicalVolume* logicTarget = new G4LogicalVolume(solidTarget,
+                                       tungsten,
+                                       "Target");
+    logicTarget->SetVisAttributes(targetVisAttribute);
+    const char* detectorImage = "planar_detector";          // set detection file name
+    const char* detectorColorMap = "defaultLinearColorMap";
+    const char* imageEvents = "250000";
 
     // --------------- Target generation method 2 - PNG image based target ------------------------------------
     
-    G4LogicalVolume* logicTarget =
-        BuildPNGTarget("docs/pump-1.png", imagePixelPitch, imageTileThickness,
-                       targetHalfThickness, world_mat, shadeMaterials, targetVisAttribute, checkOverlaps);
-    const char* detectorImage = "planar_detector";          // set detection file name
-    const char* detectorColorMap = "temGrayscale";
-    const char* imageEvents = "850000";
+    // G4LogicalVolume* logicTarget =
+    //     BuildPNGTarget("docs/pump-1.png", imagePixelPitch, imageTileThickness,
+    //                    targetHalfThickness, world_mat, shadeMaterials, targetVisAttribute, checkOverlaps);
+    // const char* detectorImage = "planar_detector";          // set detection file name
+    // const char* detectorColorMap = "temGrayscale";
+    // const char* imageEvents = "850000";
     
     /* You can change reference image file with changing file path in code*/
 
