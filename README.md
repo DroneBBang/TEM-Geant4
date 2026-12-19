@@ -122,7 +122,7 @@ In `DetectorConstruction.cc`, leave one complete target block active and wrap th
 | Target block | Specimen |
 |---|---|
 | Method 1 – original tungsten F | Builds the original outline as a 5 mm thick tungsten specimen. |
-| Method 2 – PNG | Converts [`speaki-3.png`](docs/speaki-3.png) to material indices at startup. |
+| Method 2 – PNG | Converts [`pump-1.png`](docs/pump-1.png) to material indices at startup. |
 | Method 3 – saved matrix | Reads [`speaki-3.matrix`](docs/speaki-3.matrix) at startup. The first line gives width and height, followed by 100 rows of indices from `0` to `10`. |
 
 ---
