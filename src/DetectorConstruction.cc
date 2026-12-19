@@ -30,23 +30,23 @@
 // 
 // ------------------------------------------------------------------ TEM structure schematics -----------------------------------------------------
 // 
-//                          +┏━━━━┓----------------┏━━━━┓+                                                    +┏━━━━┓----------------┏┓+
+//                          +┏━━┓----------------┏━━┓+                                                    +┏━━┓----------------┏┓+
 //                        /  ┃    ┃ ============== ┃    ┃  \                                                /  ┃    ┃ ============== ┃┃
 //                      /    ┃    ┃ ============== ┃    ┃     \                                          /     ┃    ┃ ============== ┃┃
 //                    /      ┃    ┃ ============== ┃    ┃  \     \                                    /      / ┃    ┃ ============== ┃┃
-//                  /       /┃    ┃ ============== ┃    ┃     \    +┏━┓---------------------┏━┓+    /          ┃    ┃ ============== ┃┃
-//                /      /   ┃    ┃ ============== ┃    ┃        \ |┃  ┃ =================== ┃  ┃  /     -     ┃    ┃ -------------- ┃┃
-//              /     /      ┃    ┃ ============== ┃    ┃          |┃  ┃ =================== ┃  ┃    -         ┃    ┃ -------------- ┃┃
-//            /    /         ┃    ┃ ============== ┃    ┃          |┃  ┃ =========┏┓------   ┃  ┃  -           ┃    ┃                ┃┃
-//          (★)             ┃    ┃ ============== ┃    ┃          |┃  ┃ =========┃┃         ┃  ┃              ┃    ┃                ┃┃
-//            \    \         ┃    ┃ ============== ┃    ┃          |┃  ┃ =========┗┛------   ┃  ┃  -           ┃    ┃                ┃┃
-//              \     \      ┃    ┃ ============== ┃    ┃          |┃  ┃ =================== ┃  ┃    -         ┃    ┃ -------------- ┃┃
-//                \      \   ┃    ┃ ============== ┃    ┃        / |┃  ┃ =================== ┃  ┃  \    -      ┃    ┃ -------------- ┃┃
-//                  \       \┃    ┃ ============== ┃    ┃     /    +┗━┛---------------------┗━┛+    \          ┃    ┃ ============== ┃┃
+//                  /       /┃    ┃ ============== ┃    ┃     \    +┏━┓---------------------┏━┓+    /    ┃    ┃ ============== ┃┃
+//                /      /   ┃    ┃ ============== ┃    ┃        \ |┃  ┃ =================== ┃  ┃  /     - ┃    ┃ -------------- ┃┃
+//              /     /      ┃    ┃ ============== ┃    ┃          |┃  ┃ =================== ┃  ┃    -     ┃    ┃ -------------- ┃┃
+//            /    /         ┃    ┃ ============== ┃    ┃          |┃  ┃ =========┏┓------ ┃  ┃  -       ┃    ┃                ┃┃
+//          (★)             ┃    ┃ ============== ┃    ┃          |┃  ┃ =========┃┃       ┃  ┃          ┃    ┃                ┃┃
+//            \    \         ┃    ┃ ============== ┃    ┃          |┃  ┃ =========┗┛------ ┃  ┃  -       ┃    ┃                ┃┃
+//              \     \      ┃    ┃ ============== ┃    ┃          |┃  ┃ =================== ┃  ┃    -     ┃    ┃ -------------- ┃┃
+//                \      \   ┃    ┃ ============== ┃    ┃        / |┃  ┃ =================== ┃  ┃  \    -  ┃    ┃ -------------- ┃┃
+//                  \       \┃    ┃ ============== ┃    ┃     /    +┗━┛---------------------┗━┛+    \    ┃    ┃ ============== ┃┃
 //                    \      ┃    ┃ ============== ┃    ┃  /     /                                    \      \ ┃    ┃ ============== ┃┃
 //                      \    ┃    ┃ ============== ┃    ┃     /                                          \     ┃    ┃ ============== ┃┃
 //                        \  ┃    ┃ ============== ┃    ┃  /                                                \  ┃    ┃ ============== ┃┃
-//                          +┗━━━━┛----------------┗━━━━┛+                                                    +┗━━━━┛----------------┗┛+
+//                          +┗━━┛----------------┗━━┛+                                                    +┗━━┛----------------┗┛+
 //  [ e-beam source ]       [ Lens1 ]                [ Lens2 ]        [ Lens3 ]     [ Target ]    [ Lens4 ]        [ Lens5 ]           [ Detector ]
 // 
 // 
@@ -510,29 +510,29 @@ G4VPhysicalVolume* DetectorConstruction::Construct()
     //                                    tungsten,
     //                                    "Target");
     // logicTarget->SetVisAttributes(targetVisAttribute);
-    // const char* detectorImage = "F_detector";
+    // const char* detectorImage = "planar_detector";          // set detection file name
     // const char* detectorColorMap = "defaultLinearColorMap";
     // const char* imageEvents = "250000";
 
     // --------------- Target generation method 2 - PNG image based target ------------------------------------
     
-    // G4LogicalVolume* logicTarget =
-    //     BuildPNGTarget("docs/speaki-3.png", imagePixelPitch, imageTileThickness,
-    //                    targetHalfThickness, world_mat, shadeMaterials, targetVisAttribute, checkOverlaps);
-    // const char* detectorImage = "speaki_detector";
-    // const char* detectorColorMap = "temGrayscale";
-    // const char* imageEvents = "850000";
+    G4LogicalVolume* logicTarget =
+        BuildPNGTarget("docs/pump-1.png", imagePixelPitch, imageTileThickness,
+                       targetHalfThickness, world_mat, shadeMaterials, targetVisAttribute, checkOverlaps);
+    const char* detectorImage = "planar_detector";          // set detection file name
+    const char* detectorColorMap = "temGrayscale";
+    const char* imageEvents = "850000";
     
     /* You can change reference image file with changing file path in code*/
 
     // --------------- Target generation method 3 - target mapping based saved matrix ---------------------------
     
-    G4LogicalVolume* logicTarget =
-        BuildMatrixTarget("docs/speaki-3.matrix", imagePixelPitch, imageTileThickness,
-                          targetHalfThickness, world_mat, shadeMaterials, targetVisAttribute, checkOverlaps);
-    const char* detectorImage = "speaki_detector";
-    const char* detectorColorMap = "temGrayscale";
-    const char* imageEvents = "850000";
+    // G4LogicalVolume* logicTarget =
+    //     BuildMatrixTarget("docs/speaki-3.matrix", imagePixelPitch, imageTileThickness,
+    //                       targetHalfThickness, world_mat, shadeMaterials, targetVisAttribute, checkOverlaps);
+    // const char* detectorImage = "planar_detector";          // set detection file name
+    // const char* detectorColorMap = "temGrayscale";
+    // const char* imageEvents = "850000";
     
 
 
