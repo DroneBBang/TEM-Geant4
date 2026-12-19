@@ -123,7 +123,7 @@ Geant4로 구현한 5렌즈 투과전자현미경(TEM) 모델입니다. 유효 �
 
 | 타깃 구문 | 시편 |
 |---|---|
-| Target 1 – PNG | 시작할 때 [`speaki-3.png`](docs/speaki-3.png)의 픽셀을 재료 번호로 변환합니다. |
+| Target 1 – PNG | 시작할 때 [`pump-1.png`](docs/pump-1.png)의 픽셀을 재료 번호로 변환합니다. |
 | Target 2 – saved matrix | 시작할 때 [`speaki-3.matrix`](docs/speaki-3.matrix)를 읽습니다. 첫 줄은 가로·세로 크기이며, 이어지는 100행에 `0`~`10` 재료 번호를 저장합니다. |
 | Target 3 – original tungsten F | 기존 윤곽점을 사용해 두께 5 mm의 텅스텐 F 시편을 만듭니다. |
 
